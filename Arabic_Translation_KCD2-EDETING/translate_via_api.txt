@@ -1,0 +1,10 @@
+lxml
+arabic-reshaper
+python-bidi
+deep-translator
+googletrans==4.0.0-rc1
+torch
+transformers
+psutil
+fastapi
+uvicorn
